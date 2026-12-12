@@ -1,0 +1,26 @@
+[
+    {
+        "title": "Welcome to Night Vale",
+        "release": "2012-present",
+        "genre": "surreal comedy",
+        "curator_note": "WTNV is perhaps one of the most well known audio dramas, both within and outside of the audio drama community.  It is frequently accredited with setting the bar for what is possible for narrative, production, representation, and more."
+    },
+    {
+        "title": "The Magnus Archives",
+        "release": "2016-2021",
+        "genre": "horror",
+        "curator_note": "TMA is another audio drama giant, being many people's introduction to the medium."
+    },
+    {
+        "title": "Camp Here and There",
+        "release": "2021-present",
+        "genre": "horror comedy",
+        "curator_note": "CHNT is a very unique example of a fully independent creator being able to make a living off of their audio drama, funded solely by the audience."
+    },
+    {
+        "title": "Khora Podcast",
+        "release": "2020-2022",
+        "genre": "sci-fantasy",
+        "curator_note": "Started by a group of college students, Khora Podcast represents how accessible this medium is, as long as you've got a story to tell and a microphone to record it."
+    }
+]
