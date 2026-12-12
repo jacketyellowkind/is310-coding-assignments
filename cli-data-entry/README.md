@@ -17,7 +17,7 @@ The data this script collects is the audio drama's title, when it was released, 
 Download the project files, and open the project folder in the terminal.  To install all required libraries, run:
 
 ```
-python3 cli_data_entry.py
+pip install -r requirements.txt
 ```
 
 Next, run: 
