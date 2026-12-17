@@ -1,0 +1,4 @@
+apikey
+requests
+beautifulsoup4
+rich
